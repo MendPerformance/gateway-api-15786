@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: gateway-api-15786
+  namespace: MendPerformance
+  annotations:
+    github.com/project-slug: MendPerformance/gateway-api-15786
+spec:
+  type: service
+  lifecycle: unknown
+  owner: mend.io
